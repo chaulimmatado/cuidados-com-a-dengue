@@ -190,7 +190,17 @@
     menuList.appendChild(button);
   });
 
-  document.getElementById("welcomeStart").addEventListener("click", startPresentation);
+  document.getElementById("welcomeStart").addEventListener("click", async () => {
+    startPresentation();
+    if (!document.fullscreenElement && document.documentElement.requestFullscreen) {
+      try {
+        await document.documentElement.requestFullscreen();
+      } catch (error) {
+        // The browser can deny fullscreen; the F shortcut and toolbar button remain available.
+        console.info("O navegador não permitiu abrir em tela cheia.", error);
+      }
+    }
+  });
   document.getElementById("startBtn").addEventListener("click", startPresentation);
   document.getElementById("nextBtn").addEventListener("click", next);
   document.getElementById("prevBtn").addEventListener("click", previous);

@@ -16,7 +16,7 @@ A apresentação usa SVG embutido no HTML e formas nativas no PowerPoint. Não d
 
 1. Abra a pasta do projeto.
 2. Dê um clique duplo em `index.html` para iniciar no Edge, Chrome ou outro navegador atualizado.
-3. Selecione **Iniciar apresentação** na tela inicial.
+3. Selecione **Iniciar apresentação** na tela inicial. O site solicitará tela cheia; se o navegador bloquear a solicitação, use `F` ou o botão de tela cheia.
 
 Todo o conteúdo e os controles funcionam sem internet. Os links para as fontes oficiais precisam de conexão para abrir as páginas externas.
 
@@ -32,6 +32,8 @@ Todo o conteúdo e os controles funcionam sem internet. Os links para as fontes 
 | `F` | Alterna tela cheia |
 | `Home` | Reinicia a apresentação |
 | `Esc` | Fecha menus ou painéis |
+
+Em tela cheia, pressione `F` para sair. O navegador também permite sair com `Esc`.
 
 Os botões de navegação também funcionam com o mouse. O checklist do slide 8 é interativo e a marcação vale durante a sessão atual.
 
@@ -56,3 +58,7 @@ Para trocar cores, consulte as variáveis no início de `styles.css`. Para edita
 Os sinais de alerta da dengue pedem atendimento médico imediato. A apresentação orienta a não se automedicar e não substitui a avaliação de um profissional de saúde. As metas do slide 9 são objetivos propostos, não resultados alcançados.
 
 Confira as fontes em [REFERENCIAS.md](REFERENCIAS.md).
+
+## GitHub Pages
+
+Publique `index.html`, `styles.css`, `app.js` e a pasta `assets` juntos na mesma pasta do site. No GitHub, configure Pages para usar essa pasta como origem. O site é estático e não precisa de servidor ou dependências externas.
