@@ -7,7 +7,7 @@ Apresentação educativa em português brasileiro sobre prevenção da dengue e 
 - `index.html`: apresentação interativa, com exatamente 10 slides principais.
 - `styles.css`: identidade visual, diagramação 16:9 e animações.
 - `app.js`: navegação, checklist, menu, referências e notas do apresentador.
-- `output/Comunidade_Sem_Mosquito_v2.pptx`: versão PowerPoint editável.
+- `output/Comunidade_Sem_Mosquito_v5.pptx`: versão PowerPoint editável.
 - `REFERENCIAS.md`: fontes oficiais usadas no conteúdo.
 
 A apresentação usa SVG embutido no HTML e formas nativas no PowerPoint. Não depende de bibliotecas ou arquivos externos para abrir.
