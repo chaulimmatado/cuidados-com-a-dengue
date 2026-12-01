@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B1F3A">
+  <meta name="description" content="Apresentação educativa sobre prevenção da dengue e da chikungunya.">
+  <title>Comunidade sem mosquito | Dengue e chikungunya</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-water" viewBox="0 0 64 64"><path d="M32 5C25 17 13 28 13 40a19 19 0 0 0 38 0C51 28 39 17 32 5Z"/><path d="M23 42c1 5 4 8 9 9"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 64 64"><path d="M32 6 52 14v15c0 13-8 22-20 29C20 51 12 42 12 29V14L32 6Z"/><path d="m23 32 6 6 13-14"/></symbol>
+    <symbol id="i-home" viewBox="0 0 64 64"><path d="m7 29 25-21 25 21M14 26v30h36V26M25 56V38h14v18"/></symbol>
+    <symbol id="i-mosquito" viewBox="0 0 96 96"><g fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="51" cy="46" rx="7" ry="19" transform="rotate(24 51 46)" fill="currentColor"/><path d="m48 29-5-18M53 30l11-16M44 41 27 32M46 48l-22 1M47 55 30 70M58 42l20-7M58 49l22 9M56 57l12 21M48 34c-14-14-30-5-23 3 5 5 14 4 20 1M57 36c17-12 29-3 21 5-5 4-13 2-19-2M48 30l2 5m5-2-4 5m7-2-4 6"/><path d="m42 38 3 2m-4 4 3 1m-3 5 3 1m-2 5 3 1m12-15 4 1m-4 4 4 2m-4 3 4 2" stroke="#fff" stroke-width="3"/></g></symbol>
+    <symbol id="i-eggs" viewBox="0 0 64 64"><g fill="currentColor"><ellipse cx="20" cy="40" rx="4" ry="10" transform="rotate(-25 20 40)"/><ellipse cx="31" cy="35" rx="4" ry="10" transform="rotate(-15 31 35)"/><ellipse cx="42" cy="39" rx="4" ry="10" transform="rotate(14 42 39)"/><ellipse cx="50" cy="32" rx="4" ry="9" transform="rotate(20 50 32)"/></g><path d="M11 52h43" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-larva" viewBox="0 0 64 64"><path d="M10 39c7-17 10 12 18-5s10 11 18-4 8 3 8 3" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M13 49h39" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-pupa" viewBox="0 0 64 64"><path d="M33 11c10 7 16 13 13 22-3 8-12 9-11 18 1 4-3 7-7 5-5-2-4-8-2-12 3-7 11-11 9-18-1-5-6-9-11-12" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round"/><path d="M11 56h42" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+    <symbol id="i-tire" viewBox="0 0 64 64"><circle cx="32" cy="34" r="23"/><circle cx="32" cy="34" r="11"/><path d="m18 16 6 8m21-7-6 8M54 29l-10 3M49 50l-9-7m-23 6 8-8M9 30l12 3"/></symbol>
+    <symbol id="i-bottle" viewBox="0 0 64 64"><path d="M25 8h14v9l7 8v28a5 5 0 0 1-5 5H23a5 5 0 0 1-5-5V25l7-8V8Z"/><path d="M25 17h14m-21 18h28"/></symbol>
+    <symbol id="i-tank" viewBox="0 0 64 64"><path d="M12 18h40v37H12zM9 18h46v7H9zM20 12h24v6M17 33h30M32 25v9"/></symbol>
+    <symbol id="i-pot" viewBox="0 0 64 64"><path d="M15 30h34l-4 25H19l-4-25Zm-3-5h40v6H12zM32 25c-1-11-8-15-14-16m14 16c2-13 9-17 17-17m-17 17c-3-9 0-15 3-20"/><path d="M20 9c5-2 9 2 10 7m16-8c-5 0-8 5-8 9"/></symbol>
+    <symbol id="i-gutter" viewBox="0 0 64 64"><path d="M8 18h48v17H8zM18 35v20m29-20v20M11 26h43M21 18v8m11-8v8m11-8v8"/></symbol>
+    <symbol id="i-bucket" viewBox="0 0 64 64"><path d="M13 23h38l-5 32H18l-5-32Zm6-7c2-9 24-9 26 0M19 22v-6m26 6v-6M12 23h40"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 64 64"><path d="M13 18h38l-4 39H17l-4-39Zm-4-7h46v7H9zm16 14v23m12-23v23M24 11V6h16v5"/></symbol>
+    <symbol id="i-knee" viewBox="0 0 64 64"><path d="M23 7c-3 10-1 18 3 23s2 11-2 16l-7 10m24-49c4 11 2 20-4 25-6 5-4 12 2 15l8 7M24 30c5-3 11-3 16 0m-17 8c6 3 12 3 18 0"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 64 64"><path d="M22 31V12a4 4 0 0 1 8 0v16V9a4 4 0 0 1 8 0v19V12a4 4 0 0 1 8 0v19l3-7a4 4 0 0 1 7 3l-5 19c-2 8-8 12-17 12H26c-7 0-12-5-14-12l-5-14a4 4 0 0 1 7-4l8 8Z"/></symbol>
+  </svg>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Voltar ao início" id="brandHome"><span class="brand-mark"><svg><use href="#i-shield"/></svg></span><span>COMUNIDADE <b>SEM MOSQUITO</b></span></a>
+      <div class="topbar-actions">
+        <button class="icon-button" id="menuBtn" title="Menu de slides (M)" aria-label="Abrir menu de slides"><span class="grid-icon">▦</span><span class="btn-text">Slides</span></button>
+        <button class="icon-button" id="notesBtn" title="Notas do apresentador (P)" aria-label="Abrir notas do apresentador"><span class="note-icon">▤</span><span class="btn-text">Notas</span></button>
+        <button class="icon-button" id="refsBtn" title="Referências (R)" aria-label="Abrir referências"><span class="ref-icon">↗</span><span class="btn-text">Fontes</span></button>
+        <button class="icon-button" id="fullscreenBtn" title="Tela cheia (F)" aria-label="Ativar tela cheia"><span class="fullscreen-icon">⛶</span></button>
+      </div>
+    </header>
+
+    <div class="presentation-wrap">
+      <div class="stage" id="stage" tabindex="-1" aria-label="Apresentação com 10 slides">
+        <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+
+        <section class="slide slide-cover active" data-slide="0" aria-label="Slide 1: Capa">
+          <div class="cover-copy">
+            <div class="eyebrow"><span class="pulse-dot"></span> PROJETO ESCOLAR · 2026</div>
+            <h1>COMUNIDADE<br><span>SEM MOSQUITO</span></h1>
+            <p class="cover-subtitle">Juntos contra a dengue<br>e a chikungunya.</p>
+            <div class="cover-meta">
+              <div class="meta-line"><span class="meta-label">ESCOLA</span><span class="editable" contenteditable="true" spellcheck="false">Nome da escola</span></div>
+              <div class="meta-line"><span class="meta-label">ESTUDANTES</span><span class="editable" contenteditable="true" spellcheck="false">Nome dos integrantes</span></div>
+              <div class="meta-line"><span class="meta-label">MUNICÍPIO</span><span class="editable" contenteditable="true" spellcheck="false">Município</span></div>
+            </div>
+            <div class="cover-hint"><kbd>→</kbd> Inicie para conhecer, prevenir e agir</div>
+          </div>
+          <div class="cover-art" aria-label="Ilustração vetorial educativa do mosquito Aedes aegypti">
+            <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+            <div class="art-halo"></div>
+            <svg class="hero-mosquito" viewBox="0 0 96 96" role="img" aria-label="Mosquito com listras brancas"><use href="#i-mosquito"/></svg>
+            <span class="science-tag tag-one">Aedes aegypti</span><span class="science-tag tag-two">VETOR</span>
+            <div class="art-caption"><span class="caption-line"></span> CIÊNCIA · PREVENÇÃO · COMUNIDADE</div>
+          </div>
+          <div class="cover-footer"><span>EDUCAÇÃO EM SAÚDE</span><span>10 SLIDES · 2026</span></div>
+        </section>
+
+        <section class="slide light-slide" data-slide="1" aria-label="Slide 2: O problema" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">01</span> ENTENDA O CENÁRIO</div><h2>Um problema que começa perto de nós</h2><p class="slide-deck">A prevenção ganha força quando cada pessoa observa o lugar onde vive.</p></div>
+          <div class="problem-layout">
+            <div class="problem-copy">
+              <div class="fact-row fragment"><span class="fact-icon blue"><svg><use href="#i-water"/></svg></span><div><strong>Duas doenças virais</strong><p>Dengue e chikungunya podem ser transmitidas pelo <em>Aedes aegypti</em>.</p></div></div>
+              <div class="fact-row fragment"><span class="fact-icon orange"><svg><use href="#i-home"/></svg></span><div><strong>Criadouros próximos</strong><p>Recipientes com água parada podem oferecer condições para o mosquito se reproduzir.</p></div></div>
+              <div class="fact-row fragment"><span class="fact-icon navy"><svg><use href="#i-shield"/></svg></span><div><strong>Prevenção compartilhada</strong><p>Observar e cuidar dos espaços é uma tarefa de moradores, escola e poder público.</p></div></div>
+            </div>
+            <div class="problem-art">
+              <div class="diagram-header"><span>UM FOCO PODE COMEÇAR PEQUENO</span><span class="diagram-pulse"></span></div>
+              <div class="mini-yard">
+                <div class="yard-sun"></div><div class="yard-ground"></div>
+                <div class="yard-house"><div class="roof"></div><div class="house-body"><span></span><i></i></div></div>
+                <div class="yard-can yard-a"><div class="can-water"></div></div>
+                <div class="yard-bottle"><span></span></div>
+                <div class="yard-marker marker-a"><b>1</b><span></span></div><div class="yard-marker marker-b"><b>2</b><span></span></div>
+                <div class="yard-label label-a">balde descoberto</div><div class="yard-label label-b">garrafa no quintal</div>
+                <svg class="tiny-mosquito" viewBox="0 0 96 96"><use href="#i-mosquito"/></svg>
+              </div>
+              <div class="diagram-foot"><span><i class="legend-dot orange-dot"></i> água acumulada</span><span>Ilustração educativa</span></div>
+            </div>
+          </div>
+          <div class="slide-source">Fonte: Ministério da Saúde · Dengue e Aedes aegypti</div>
+        </section>
+
+        <section class="slide light-slide" data-slide="2" aria-label="Slide 3: Conhecendo o mosquito" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">02</span> O VETOR</div><h2>Quem é o <em>Aedes aegypti</em>?</h2><p class="slide-deck">Pequeno no tamanho, fácil de reconhecer pelas marcações brancas.</p></div>
+          <div class="mosquito-layout">
+            <div class="mosquito-profile">
+              <div class="profile-ring"><svg viewBox="0 0 96 96"><use href="#i-mosquito"/></svg><span class="callout-dot dot-head"></span><span class="callout-dot dot-leg"></span></div>
+              <div class="profile-label label-head"><b>Corpo escuro</b><span>marca clara no dorso</span></div>
+              <div class="profile-label label-leg"><b>Pernas rajadas</b><span>listras brancas visíveis</span></div>
+              <div class="profile-caption">Ilustração vetorial em escala ampliada</div>
+            </div>
+            <div class="life-cycle">
+              <div class="cycle-title"><span>CICLO DE VIDA</span><span class="cycle-loop">◌</span></div>
+              <div class="cycle-track">
+                <div class="cycle-stage revealed"><div class="stage-icon eggs"><svg><use href="#i-eggs"/></svg></div><b>Ovos</b><small>próximos à água</small></div><span class="cycle-arrow fragment">›</span>
+                <div class="cycle-stage fragment"><div class="stage-icon larvae"><svg><use href="#i-larva"/></svg></div><b>Larvas</b><small>vivem na água</small></div><span class="cycle-arrow fragment">›</span>
+                <div class="cycle-stage fragment"><div class="stage-icon pupae"><svg><use href="#i-pupa"/></svg></div><b>Pupas</b><small>transição</small></div><span class="cycle-arrow fragment">›</span>
+                <div class="cycle-stage fragment"><div class="stage-icon adult"><svg><use href="#i-mosquito"/></svg></div><b>Adulto</b><small>pode reiniciar o ciclo</small></div>
+              </div>
+              <div class="cycle-waterline"><span>RECIPIENTE COM ÁGUA</span><div class="waterline"><i></i><i></i><i></i></div></div>
+              <div class="cycle-takeaway"><span class="takeaway-mark">!</span><span>Sem recipiente com água acumulada, faltam condições para as fases jovens se desenvolverem.</span></div>
+            </div>
+          </div>
+          <div class="slide-source">Fonte: Ministério da Saúde · Aedes aegypti</div>
+        </section>
+
+        <section class="slide light-slide" data-slide="3" aria-label="Slide 4: Dengue" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">03</span> RECONHEÇA E PROCURE CUIDADO</div><h2>Dengue: sintomas e cuidados</h2><p class="slide-deck">Os sintomas variam. Sinais de alerta pedem atendimento imediato.</p></div>
+          <div class="dengue-layout">
+            <div class="symptom-panel">
+              <div class="panel-overline">SINTOMAS COMUNS</div>
+              <div class="symptom-grid">
+                <div class="symptom-item fragment"><span class="symptom-symbol fever">°</span><span>Febre</span></div>
+                <div class="symptom-item fragment"><span class="symptom-symbol head">◉</span><span>Dor de cabeça</span></div>
+                <div class="symptom-item fragment"><span class="symptom-symbol eye">◎</span><span>Dor atrás dos olhos</span></div>
+                <div class="symptom-item fragment"><span class="symptom-symbol muscle">⌁</span><span>Dores musculares</span></div>
+                <div class="symptom-item fragment"><span class="symptom-symbol nausea">≈</span><span>Náuseas</span></div>
+                <div class="symptom-item fragment"><span class="symptom-symbol skin">✦</span><span>Manchas na pele</span></div>
+              </div>
+              <div class="progression-note"><span class="progression-mark">↗</span><p>A dengue pode evoluir para formas graves.</p></div>
+            </div>
+            <aside class="alert-panel">
+              <div class="alert-heading"><span class="alert-mark">!</span><div><span>ATENÇÃO</span><h3>Sinais de alerta</h3></div></div>
+              <ul class="alert-list">
+                <li class="fragment"><span></span>Dor abdominal intensa</li><li class="fragment"><span></span>Vômitos persistentes</li>
+                <li class="fragment"><span></span>Sangramentos</li><li class="fragment"><span></span>Dificuldade para respirar</li><li class="fragment"><span></span>Fraqueza intensa</li>
+              </ul>
+              <div class="urgent-note"><strong>Procure atendimento médico imediatamente.</strong><span>Não se automedique.</span></div>
+            </aside>
+          </div>
+          <div class="slide-source">Fonte: Ministério da Saúde · Dengue e sinais de alarme</div>
+        </section>
+
+        <section class="slide light-slide" data-slide="4" aria-label="Slide 5: Chikungunya" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">04</span> RECONHEÇA E PROCURE CUIDADO</div><h2>Chikungunya: uma doença que pode deixar consequências</h2><p class="slide-deck">A dor articular intensa é uma característica frequente da chikungunya.</p></div>
+          <div class="chik-layout">
+            <div class="chik-symptoms">
+              <div class="panel-overline">SINTOMAS QUE PODEM APARECER</div>
+              <div class="chik-list"><div class="chik-chip fragment"><span class="tiny-sun">°</span>Febre</div><div class="chik-chip emphasis fragment"><span>✳</span>Dor articular intensa</div><div class="chik-chip fragment"><span>◌</span>Inchaço nas articulações</div><div class="chik-chip fragment"><span>⌁</span>Cansaço</div><div class="chik-chip fragment"><span>✦</span>Manchas na pele</div></div>
+              <div class="duration-callout"><span class="duration-icon">↗</span><p>Em algumas pessoas, as dores articulares podem persistir por meses.</p></div>
+              <p class="clinical-note">Se houver suspeita ou sintomas, procure um profissional de saúde.</p>
+            </div>
+            <div class="joint-art" aria-label="Representação educativa de articulações que podem ser afetadas"><div class="joint-orbit orbit-knee"></div><div class="joint-orbit orbit-hand"></div>
+              <div class="joint-card joint-knee"><svg><use href="#i-knee"/></svg><span>JOELHO</span><i class="joint-pulse"></i></div>
+              <div class="joint-card joint-hand"><svg><use href="#i-hand"/></svg><span>MÃOS</span><i class="joint-pulse"></i></div>
+              <div class="joint-card joint-ankle"><svg><use href="#i-knee"/></svg><span>TORNOZELOS</span><i class="joint-pulse"></i></div>
+              <div class="joint-caption">Representação educativa · sem indicação de diagnóstico</div>
+            </div>
+          </div>
+          <div class="slide-source">Fonte: Ministério da Saúde · Chikungunya</div>
+        </section>
+
+        <section class="slide light-slide" data-slide="5" aria-label="Slide 6: Dengue versus chikungunya" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">05</span> COMPARE COM CUIDADO</div><h2>Duas doenças, sintomas diferentes</h2><p class="slide-deck">Há sinais que se parecem e aspectos que se destacam em cada doença.</p></div>
+          <div class="compare-grid">
+            <article class="compare-card dengue-card"><div class="compare-card-head"><span class="compare-orb dengue-orb">D</span><div><span>ARBOVIROSE</span><h3>Dengue</h3></div><span class="card-cross">+</span></div><div class="compare-points"><div class="compare-point fragment"><i class="point-icon">01</i><p><strong>Febre</strong><span>Início geralmente repentino.</span></p></div><div class="compare-point fragment"><i class="point-icon">02</i><p><strong>Dor de cabeça</strong><span>Também pode ocorrer atrás dos olhos.</span></p></div><div class="compare-point fragment"><i class="point-icon">03</i><p><strong>Dores musculares</strong><span>Podem acompanhar o quadro.</span></p></div><div class="compare-point fragment"><i class="point-icon warning">!</i><p><strong>Complicações</strong><span>Em alguns casos, podem ocorrer complicações hemorrágicas.</span></p></div></div></article>
+            <article class="compare-card chik-card"><div class="compare-card-head"><span class="compare-orb chik-orb">C</span><div><span>ARBOVIROSE</span><h3>Chikungunya</h3></div><span class="card-cross">+</span></div><div class="compare-points"><div class="compare-point fragment"><i class="point-icon">01</i><p><strong>Febre</strong><span>Também pode estar presente.</span></p></div><div class="compare-point fragment"><i class="point-icon joint">02</i><p><strong>Dor articular intensa</strong><span>Frequentemente se destaca.</span></p></div><div class="compare-point fragment"><i class="point-icon joint">03</i><p><strong>Inchaço articular</strong><span>Pode ocorrer nas articulações doloridas.</span></p></div><div class="compare-point fragment"><i class="point-icon persistent">↗</i><p><strong>Dor persistente</strong><span>Em algumas pessoas, pode durar meses.</span></p></div></div></article>
+          </div>
+          <div class="diagnosis-note"><span class="note-shield"><svg><use href="#i-shield"/></svg></span><p>Os sintomas podem ser semelhantes. <strong>Somente profissionais de saúde podem fazer a avaliação e o diagnóstico adequado.</strong></p></div>
+          <div class="slide-source">Fontes: Ministério da Saúde · Dengue e chikungunya</div>
+        </section>
+
+        <section class="slide light-slide" data-slide="6" aria-label="Slide 7: Criadouros" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">06</span> PROCURE AO REDOR</div><h2>Os criadouros podem estar ao nosso redor</h2><p class="slide-deck">Uma inspeção cuidadosa ajuda a encontrar recipientes que acumulam água.</p></div>
+          <div class="breeding-layout">
+            <div class="container-grid">
+              <div class="container-item fragment"><span class="container-icon"><svg><use href="#i-tire"/></svg></span><b>Pneus</b></div>
+              <div class="container-item fragment"><span class="container-icon"><svg><use href="#i-bottle"/></svg></span><b>Garrafas</b></div>
+              <div class="container-item fragment"><span class="container-icon"><svg><use href="#i-tank"/></svg></span><b>Caixas-d'água</b></div>
+              <div class="container-item fragment"><span class="container-icon"><svg><use href="#i-pot"/></svg></span><b>Vasos</b></div>
+              <div class="container-item fragment"><span class="container-icon"><svg><use href="#i-gutter"/></svg></span><b>Calhas</b></div>
+              <div class="container-item fragment"><span class="container-icon"><svg><use href="#i-bucket"/></svg></span><b>Baldes</b></div>
+              <div class="container-item fragment"><span class="container-icon"><svg><use href="#i-trash"/></svg></span><b>Recipientes descartados</b></div>
+              <div class="container-item fragment"><span class="container-icon trash-scene"><svg><use href="#i-water"/></svg><i></i></span><b>Lixo que acumula água</b></div>
+            </div>
+            <aside class="yard-scan"><div class="scan-top"><span>VISTORIA DO QUINTAL</span><span class="scan-status"><i></i> OBSERVE</span></div><div class="scan-illustration"><div class="scan-circle"></div><div class="scan-home"><span></span><i></i><b></b></div><div class="scan-tire"><i></i></div><div class="scan-leaf leaf-one"></div><div class="scan-leaf leaf-two"></div><div class="scan-glass"></div><div class="scan-line"></div></div><div class="scan-footer"><span class="scan-number">01</span><p>Olhe em recipientes<br>visíveis e discretos.</p><svg><use href="#i-arrow"/></svg></div></aside>
+          </div>
+          <div class="prevention-banner"><span class="banner-icon"><svg><use href="#i-shield"/></svg></span><strong>A prevenção começa pela eliminação dos locais onde o mosquito pode depositar seus ovos.</strong><span class="banner-dots">•••</span></div>
+          <div class="slide-source">Fonte: Ministério da Saúde · Como controlar o Aedes aegypti</div>
+        </section>
+
+        <section class="slide light-slide" data-slide="7" aria-label="Slide 8: Como prevenir" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">07</span> UMA ROTINA POSSÍVEL</div><h2>Pequenas atitudes. Grandes resultados.</h2><p class="slide-deck">Marque cada ação enquanto acompanha o checklist da sua casa.</p></div>
+          <div class="prevention-layout">
+            <div class="checklist-panel">
+              <div class="checklist-top"><span>CHECKLIST SEMANAL</span><span class="checked-count"><b id="checkedCount">0</b> / 7</span></div>
+              <div class="progress-track"><div class="progress-fill" id="checkProgress"></div></div>
+              <div class="check-list">
+                <label class="check-row"><input type="checkbox"><span class="custom-check"><svg><use href="#i-check"/></svg></span><span>Manter a caixa-d'água bem fechada</span></label>
+                <label class="check-row"><input type="checkbox"><span class="custom-check"><svg><use href="#i-check"/></svg></span><span>Eliminar recipientes com água parada</span></label>
+                <label class="check-row"><input type="checkbox"><span class="custom-check"><svg><use href="#i-check"/></svg></span><span>Limpar calhas e ralos</span></label>
+                <label class="check-row"><input type="checkbox"><span class="custom-check"><svg><use href="#i-check"/></svg></span><span>Guardar garrafas e pneus corretamente</span></label>
+                <label class="check-row"><input type="checkbox"><span class="custom-check"><svg><use href="#i-check"/></svg></span><span>Esfregar os recipientes de água dos animais</span></label>
+                <label class="check-row"><input type="checkbox"><span class="custom-check"><svg><use href="#i-check"/></svg></span><span>Verificar o quintal toda semana</span></label>
+                <label class="check-row"><input type="checkbox"><span class="custom-check"><svg><use href="#i-check"/></svg></span><span>Usar proteção contra picadas conforme a orientação sanitária</span></label>
+              </div>
+            </div>
+            <aside class="ten-minute-card"><div class="timer-ring"><div class="timer-center"><strong>10</strong><span>MIN</span></div><i class="timer-tick tick-a"></i><i class="timer-tick tick-b"></i><i class="timer-tick tick-c"></i><i class="timer-tick tick-d"></i></div><div class="timer-caption"><span>UMA VEZ POR SEMANA</span><h3>Reserve 10 minutos</h3><p>para procurar possíveis criadouros em casa.</p></div><div class="timer-decoration"><span>01</span><span>02</span><span>03</span></div></aside>
+          </div>
+          <div class="slide-source">Fonte: Ministério da Saúde · Aedes aegypti · As ações seguem a orientação sanitária local</div>
+        </section>
+
+        <section class="slide light-slide" data-slide="8" aria-label="Slide 9: Ação comunitária" aria-hidden="true">
+          <div class="slide-head"><div class="section-label"><span class="section-number">08</span> PLANO DE AÇÃO DOS ESTUDANTES</div><h2>O que podemos fazer juntos?</h2><p class="slide-deck">Metas propostas para uma atividade educativa mensurável.</p></div>
+          <div class="action-layout">
+            <div class="action-plan"><div class="plan-stamp"><span class="stamp-icon">◎</span><div><b>PROJETO ESCOLAR</b><span>Plano de ação · 2026</span></div><span class="proposed-pill">OBJETIVOS</span></div><div class="action-steps"><div class="action-step fragment"><span class="step-n">01</span><p><strong>Preparar o material</strong><span>Criar uma apresentação educativa com 10 slides</span></p><div class="step-line"></div><span class="goal-tag">10 slides</span></div><div class="action-step fragment"><span class="step-n">02</span><p><strong>Compartilhar com a comunidade</strong><span>Realizar pelo menos uma apresentação</span></p><div class="step-line"></div><span class="goal-tag">≥ 1 encontro</span></div><div class="action-step fragment"><span class="step-n">03</span><p><strong>Alcançar moradores</strong><span>Convidar alunos, professores e moradores</span></p><div class="step-line"></div><span class="goal-tag">30 pessoas</span></div></div></div>
+            <div class="metrics-panel"><div class="metrics-top"><span>INDICADORES DE AVALIAÇÃO</span><span class="metrics-icon">▥</span></div><div class="metric"><div class="metric-label"><span>Medidas preventivas ensinadas</span><b>5+</b></div><div class="metric-track"><i></i></div></div><div class="metric"><div class="metric-label"><span>Perguntas na avaliação</span><b>3</b></div><div class="metric-track"><i></i></div></div><div class="metric"><div class="metric-label"><span>Resultados registrados</span><b>100%</b></div><div class="metric-track"><i></i></div></div><div class="metrics-foot"><span class="target-symbol">◎</span><p>Os números são <strong>metas propostas</strong>. As marcas não indicam progresso ou resultados.</p></div></div>
+          </div>
+          <div class="action-footer"><span class="footer-badge">PASSOS SIMPLES</span><span>Planejar <i>·</i> apresentar <i>·</i> avaliar <i>·</i> registrar</span><span>PROPOSTA ESTUDANTIL</span></div>
+        </section>
+
+        <section class="slide slide-close" data-slide="9" aria-label="Slide 10: Conclusão" aria-hidden="true">
+          <div class="close-glow"></div><div class="close-copy"><div class="section-label"><span class="section-number">09</span> CONCLUSÃO</div><h2>A prevenção começa<br>com cada um de nós</h2><p class="close-message">Combater a dengue e a chikungunya é uma responsabilidade coletiva. Pequenas atitudes, feitas regularmente, podem ajudar a proteger nossa família, nossa escola e nossa comunidade.</p><div class="final-cta"><span class="cta-symbol"><svg><use href="#i-shield"/></svg></span><div><span>FAÇA SUA PARTE</span><strong>ELIMINE OS CRIADOUROS</strong></div><svg class="cta-arrow"><use href="#i-arrow"/></svg></div><div class="thanks">Obrigado pela atenção.</div><div class="student-line"><span>ESTUDANTES</span><span class="editable" contenteditable="true" spellcheck="false">Nome dos integrantes</span></div><div class="student-line"><span>ESCOLA · MUNICÍPIO</span><span class="editable" contenteditable="true" spellcheck="false">Nome da escola · Município</span></div></div>
+          <div class="close-art" aria-hidden="true"><div class="close-orbit"></div><div class="close-orbit orbit-sm"></div><div class="close-map map-1"></div><div class="close-map map-2"></div><div class="close-map map-3"></div><div class="close-shield"><svg><use href="#i-shield"/></svg></div><span class="close-pin pin-one"></span><span class="close-pin pin-two"></span><span class="close-pin pin-three"></span><div class="close-caption">CUIDADO COLETIVO<br><span>COMUNIDADE · ESCOLA · FAMÍLIA</span></div></div>
+        </section>
+
+        <div class="welcome-screen" id="welcome"><div class="welcome-card"><span class="welcome-kicker"><i></i> PROJETO DE CONSCIENTIZAÇÃO</span><h2>Um olhar atento<br>faz diferença.</h2><p>Uma conversa sobre dengue, chikungunya e as atitudes que cabem na rotina de todos nós.</p><button id="welcomeStart" class="welcome-start">Iniciar apresentação <svg><use href="#i-arrow"/></svg></button><span class="welcome-offline">FUNCIONA SEM INTERNET · 10 SLIDES</span></div></div>
+        <div class="slide-overlay" id="slideMenu" aria-hidden="true"><div class="overlay-card menu-card"><div class="overlay-header"><div><span>ATALHOS</span><h3>Ir para um slide</h3></div><button class="close-overlay" data-close="menu" aria-label="Fechar menu">×</button></div><nav class="slide-menu-list" id="slideMenuList"></nav><div class="overlay-hint">Use as setas do teclado para avançar ou voltar</div></div></div>
+        <div class="slide-overlay" id="references" aria-hidden="true"><div class="overlay-card refs-card"><div class="overlay-header"><div><span>BASE CIENTÍFICA</span><h3>Referências</h3></div><button class="close-overlay" data-close="refs" aria-label="Fechar referências">×</button></div><p class="refs-intro">Conteúdo científico baseado em materiais oficiais do Ministério da Saúde. As metas exibidas são propostas do projeto escolar.</p><div class="reference-list">
+            <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aedes-aegypti" target="_blank" rel="noreferrer"><span class="ref-type">VETOR E PREVENÇÃO</span><strong>Aedes aegypti</strong><span>Ministério da Saúde · características, prevenção e vistoria semanal</span><svg><use href="#i-arrow"/></svg></a>
+            <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue" target="_blank" rel="noreferrer"><span class="ref-type">SINTOMAS E CUIDADOS</span><strong>Dengue</strong><span>Ministério da Saúde · sintomas, sinais de alerta e prevenção</span><svg><use href="#i-arrow"/></svg></a>
+            <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue/faq/dengue/quais-sao-os-sinais-de" target="_blank" rel="noreferrer"><span class="ref-type">ATENDIMENTO</span><strong>Quais são os sinais de alarme?</strong><span>Ministério da Saúde · retorno imediato ao serviço de saúde</span><svg><use href="#i-arrow"/></svg></a>
+            <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/c/chikungunya/chikungunya/" target="_blank" rel="noreferrer"><span class="ref-type">SINTOMAS E DIAGNÓSTICO</span><strong>Chikungunya</strong><span>Ministério da Saúde · sintomas, evolução e orientação profissional</span><svg><use href="#i-arrow"/></svg></a>
+            <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/a/aedes-aegypti/vigilancia-entomologica/vigilancia-entomologica/" target="_blank" rel="noreferrer"><span class="ref-type">CICLO DE VIDA</span><strong>Vigilância e controle do vetor</strong><span>Ministério da Saúde · fases de desenvolvimento do Aedes</span><svg><use href="#i-arrow"/></svg></a>
+          </div><div class="refs-foot">A apresentação não substitui avaliação de um profissional de saúde.</div></div></div>
+        <aside class="presenter-notes" id="presenterNotes" aria-hidden="true"><div class="notes-head"><div><span>PAINEL DO APRESENTADOR</span><h3 id="noteTitle">Slide 1</h3></div><button class="close-overlay" data-close="notes" aria-label="Fechar notas">×</button></div><div class="notes-body" id="noteBody"></div><div class="notes-foot">Atalho: P · Fontes: R</div></aside>
+      </div>
+    </div>
+
+    <footer class="controlbar">
+      <div class="progress-info"><span class="slide-count"><b id="slideCurrent">01</b><i>/</i><span>10</span></span><div class="progress-rail"><div class="progress-value" id="progressValue"></div></div><span class="progress-label" id="progressLabel">CAPA</span></div>
+      <div class="controls"><button id="restartBtn" class="control-btn" title="Reiniciar (Home)" aria-label="Reiniciar apresentação">↺</button><button id="prevBtn" class="control-btn" title="Voltar (←)" aria-label="Slide anterior">←</button><button id="nextBtn" class="control-btn next-control" title="Avançar (→)" aria-label="Próximo slide">→</button><button id="startBtn" class="start-button">Iniciar apresentação <svg><use href="#i-arrow"/></svg></button></div>
+    </footer>
+  </main>
+  <div class="keyboard-hint" id="keyboardHint"><kbd>←</kbd><kbd>→</kbd> navegar <span>·</span> <kbd>M</kbd> menu <span>·</span> <kbd>R</kbd> referências <span>·</span> <kbd>F</kbd> tela cheia</div>
+  <script src="app.js" defer></script>
+</body>
+</html>
